@@ -18,6 +18,21 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&family=Special+Elite&family=Young+Serif&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/test/v1/site.css?v=devices-craft">
+<style>
+  .team {
+    max-width:32rem;
+    margin:clamp(3.75rem,8vw,6rem) auto 0;
+    scroll-margin-top:6rem;
+  }
+  .low.end .team h2 { font-size:clamp(1.9rem,4vw,2.7rem); margin:0 auto .65rem; }
+  .team h3 { margin:0; font:600 1.15rem/1.35 var(--text); }
+  .team p { margin:.75rem auto 0; font:400 1rem/1.6 var(--text); }
+  .team a { color:inherit; text-underline-offset:.2em; }
+  .team a:focus-visible, .foot a[href="#team"]:focus-visible {
+    outline:2px solid var(--ink);
+    outline-offset:4px;
+  }
+</style>
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -346,7 +361,14 @@
 <section class="low end" id="end"><div class="low-in">
   <h2>Make their first story tonight.</h2>
   <a class="cta" href="/test/download"><span class="beta-full">Download the Namesake app (beta)</span><span class="beta-short">Download the app (beta)</span></a>
-  <footer class="foot"><a href="/test/v1/how-it-works.html">How we shape their stories</a><a href="/blog.html">Blog</a><a href="/faq.html">FAQ</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/delete-account.html">Delete account</a><span>&copy; 2026 Namesake &middot; Amsterdam</span></footer>
+  <section class="team" id="team" aria-labelledby="team-title">
+    <h2 id="team-title">The Team</h2>
+    <h3>Nicholas Abrahams, Founder</h3>
+    <p>I’m the solo founder of Namesake. It started with the bedtime stories I made up for my daughter, and I built it so other families could make their own.</p>
+    <p>Before Namesake, I led teams in strategy, analytics and commercial roles at Uber, sennder and Numa.</p>
+    <p><a href="https://www.linkedin.com/in/nick-abrahams-a4422a/">Nicholas on LinkedIn</a></p>
+  </section>
+  <footer class="foot"><a href="/test/v1/how-it-works.html">How we shape their stories</a><a href="#team">The Team</a><a href="/blog.html">Blog</a><a href="/faq.html">FAQ</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/delete-account.html">Delete account</a><span>&copy; 2026 Namesake &middot; Amsterdam</span></footer>
 </div></section>
 
 <script>
