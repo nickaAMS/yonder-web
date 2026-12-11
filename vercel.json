@@ -2,6 +2,11 @@
   "outputDirectory": ".",
   "redirects": [
     {
+      "source": "/test/download",
+      "destination": "/download",
+      "permanent": false
+    },
+    {
       "source": "/blog/why-i-built-yonder.html",
       "destination": "/blog/why-i-built-namesake.html",
       "permanent": true

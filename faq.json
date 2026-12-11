@@ -12,7 +12,7 @@
         {
           "q": "What languages can stories be made in, and is Namesake available yet?",
           "a": [
-            "English, French, German, Spanish, Italian and Dutch, with more coming. Namesake is currently in public beta. You can ask for an invitation using the form at the bottom of the Namesake website."
+            "English, French, German, Spanish, Italian and Dutch, with more coming. Namesake is free during early access. Choose “Get the app” and follow the steps for Apple TestFlight on iPhone or iPad, or Google Play on Android. There’s no waiting list."
           ]
         }
       ]
@@ -98,7 +98,7 @@
         {
           "q": "Is Namesake free, and how many stories do I get?",
           "a": [
-            "There are three tiers: free, standard and premium. Each tier includes a set number of new stories a month, see plan details for the specifics."
+            "During early access, you can make up to 60 new stories per month for free. Replays don’t count. The standard free plan allows 3 new stories in your first month and 2 per month after that."
           ]
         },
         {
