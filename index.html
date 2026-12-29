@@ -13,6 +13,8 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=namesake">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Fetch these small pages ahead of the images, so a click doesn't queue behind them. -->
+  <script type="speculationrules">{"prefetch":[{"urls":["/team/","/download"],"eagerness":"immediate"}]}</script>
 <title>Namesake - personalised bedtime stories</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,7 +27,7 @@
 
 <!-- header: fixed for the whole page -->
 <div class="top" id="top"><div class="topwrap"><div class="valance" aria-hidden="true"></div></div>
-      <a class="wordmark" href="#"><img src="/public/namesake-wordmark.webp" alt="Namesake" width="1004" height="324"></a>
+      <a class="wordmark" href="#"><img src="/public/home-optimized/namesake-wordmark.webp" alt="Namesake" width="1004" height="324"></a>
       <div class="nav-l"><a href="/blog.html">Blog</a><a href="/faq.html">FAQ</a></div><div class="nav-r"><a href="/download">Get the app</a></div>
 </div>
 
@@ -39,7 +41,7 @@
       <h2 id="createTitle">How it works<span class="hero-subtitle">First, your child. The hero of every story.</span></h2>
       <figure class="paper-rose">
         <div class="portrait" role="img" aria-label="Rose in terracotta dungarees, with a blonde bob and a cheeky smile">
-          <img data-rose-layer="brown" src="/test/v1/assets-hero-rose/rose-head-brown.webp" width="520" height="1500" alt="" hidden>
+          <img data-rose-layer="brown" src="/public/home-optimized/rose-head-brown.webp" width="520" height="1500" alt="" hidden>
           <img data-rose-layer="head" src="/test/v1/assets-hero-rose/rose-head.webp" width="520" height="1500" alt="" hidden>
           <img data-rose-layer="body" src="/test/v1/assets-hero-rose/rose-body.webp" width="520" height="1500" alt="" hidden>
           <img data-rose-layer="smile" src="/test/v1/assets-hero-rose/rose-smile.webp" width="520" height="1500" alt="" hidden>
@@ -62,33 +64,33 @@
     <div class="inv-head b"><p class="caps">Made in about a minute</p><h2>Then we craft the story and a cover.</h2></div>
 
     <div class="scene" id="scene" style="--cx:79%; --cxm:74%;">
-      <div class="scn birchrow b2"><img src="/test/assets-v3/birchrow.webp" alt=""></div><div class="scn birchrow"><img src="/test/assets-v3/birchrow.webp" alt=""></div><div class="scn birchrow b3"><img src="/test/assets-v3/birchrow.webp" alt=""></div>
-      <div class="scn birch m" style="--x:88%; --xm:74%"><img src="/test/assets-v3/birch.webp" alt=""></div>
-      <div class="scn cottage" style="--x:80%; --xm:56%"><img src="/test/assets-v3/cottage.webp" alt=""></div>
-      <div class="scn grass"><img src="/test/assets-v3/grass.webp" alt=""></div>
-      <div class="scn mush a"><img src="/test/assets-v3/mushrooms.webp" alt=""></div><div class="scn mush b" style="--x:80%; --xm:56%"><img src="/test/assets-v3/mushrooms.webp" alt=""></div>
+      <div class="scn birchrow b2"><img loading="lazy" src="/test/assets-v3/birchrow.webp" alt=""></div><div class="scn birchrow"><img loading="lazy" src="/test/assets-v3/birchrow.webp" alt=""></div><div class="scn birchrow b3"><img loading="lazy" src="/test/assets-v3/birchrow.webp" alt=""></div>
+      <div class="scn birch m" style="--x:88%; --xm:74%"><img loading="lazy" src="/test/assets-v3/birch.webp" alt=""></div>
+      <div class="scn cottage" style="--x:80%; --xm:56%"><img loading="lazy" src="/test/assets-v3/cottage.webp" alt=""></div>
+      <div class="scn grass"><img loading="lazy" src="/test/assets-v3/grass.webp" alt=""></div>
+      <div class="scn mush a"><img loading="lazy" src="/public/home-optimized/mushrooms.webp" alt=""></div><div class="scn mush b" style="--x:80%; --xm:56%"><img loading="lazy" src="/public/home-optimized/mushrooms.webp" alt=""></div>
 
-      <div class="fig" data-name="Rose" style="--x:22%; --xm:20%; --h:25vh; --hm:23vh; --tx:22px; --td:-5.4rem"><img src="/test/assets-v3/rose.webp" alt="Paper figure of Rose in striped pyjamas"><div class="tagwrap"><div class="tagcard"><span data-t="The hero|Rose, aged 5. In her pyjamas, obviously."></span></div></div></div>
-      <div class="fig" data-name="Foxy" style="--x:30%; --xm:33%; --h:13vh; --hm:12vh; --b:11vh; --td:1.2rem"><img src="/test/assets-v3/fox.webp" alt="Foxy, a plush toy fox with stitched eyes"><div class="tagwrap"><div class="tagcard"><span data-t="Her cuddly fox|Foxy. Always by her side."></span></div></div></div>
-      <div class="fig" data-name="Daddy" style="--x:42%; --xm:47%; --h:33vh; --hm:30vh; --lift:1.2rem"><img src="/test/assets-v3/daddy.webp" alt="Paper figure of Daddy in odd socks"><div class="tagwrap"><div class="tagcard"><span data-t="The sidekick|Daddy. Curly hair, odd socks. Brave-ish."></span></div></div></div>
-      <div class="fig trouble" data-chip="The pesto" style="--x:54%; --xm:61%; --h:9vh; --hm:7.5vh; --b:15vh; --bm:1vh"><img src="/test/assets-v3/pestobowl.webp" alt="A bowl of pasta pesto"><div class="tagwrap"><div class="tagcard"><span data-t="The plot|All the pasta pesto in Amsterdam. Stolen."></span><span class="who"><b>Whose idea?</b><u class="x">Rose&rsquo;s</u><u>Yours</u><u>Namesake&rsquo;s</u></span></div></div></div>
-      <div class="fig pot" style="--x:62%; --xm:63%; --h:15vh; --hm:min(10vh, 20vw); --b:13vh; --bm:8vh"><img src="/test/assets-v3/cauldron.webp" alt="An enormous pot of stolen pesto"></div>
-      <div class="fig" data-name="Wicked Witch" style="--x:max(74%, calc(62% + 16vh)); --xm:87%; --h:36vh; --hm:min(32vh, 69vw); --b:14vh; --bm:14vh; --lift:.4rem; --tx:min(-20px, calc(13vw - 84px))"><img src="/test/v1/assets-v3/wicked-witch-front.webp" alt="Front-facing paper figure of the Wicked Witch in a plum dress, holding a green potion"><div class="tagwrap"><div class="tagcard"><span data-t="The baddy|The Wicked Witch. Prime suspect in pesto pinching."></span></div></div></div>
-      <div class="fig extra" data-chip="The badger" style="--x:13%; --xm:9%; --h:13vh; --hm:9.5vh; --b:11vh; --bm:1.2vh; --tx:26px"><img class="happy" src="/test/assets-v3/badger-happy.webp" alt="A hopeful badger with muddy knees"><img class="sad" src="/test/assets-v3/badger-sad.webp" alt=""><div class="tagwrap"><div class="tagcard"><span data-t="Not in the cast|A badger with muddy knees. Came anyway."></span></div></div></div>
-      <div class="scn birch l"><img src="/test/assets-v3/birch.webp" alt=""></div><div class="scn birch r"><img src="/test/assets-v3/birch.webp" alt=""></div>
+      <div class="fig" data-name="Rose" style="--x:22%; --xm:20%; --h:25vh; --hm:23vh; --tx:22px; --td:-5.4rem"><img loading="lazy" src="/test/assets-v3/rose.webp" alt="Paper figure of Rose in striped pyjamas"><div class="tagwrap"><div class="tagcard"><span data-t="The hero|Rose, aged 5. In her pyjamas, obviously."></span></div></div></div>
+      <div class="fig" data-name="Foxy" style="--x:30%; --xm:33%; --h:13vh; --hm:12vh; --b:11vh; --td:1.2rem"><img loading="lazy" src="/public/home-optimized/fox.webp" alt="Foxy, a plush toy fox with stitched eyes"><div class="tagwrap"><div class="tagcard"><span data-t="Her cuddly fox|Foxy. Always by her side."></span></div></div></div>
+      <div class="fig" data-name="Daddy" style="--x:42%; --xm:47%; --h:33vh; --hm:30vh; --lift:1.2rem"><img loading="lazy" src="/test/assets-v3/daddy.webp" alt="Paper figure of Daddy in odd socks"><div class="tagwrap"><div class="tagcard"><span data-t="The sidekick|Daddy. Curly hair, odd socks. Brave-ish."></span></div></div></div>
+      <div class="fig trouble" data-chip="The pesto" style="--x:54%; --xm:61%; --h:9vh; --hm:7.5vh; --b:15vh; --bm:1vh"><img loading="lazy" src="/public/home-optimized/pestobowl.webp" alt="A bowl of pasta pesto"><div class="tagwrap"><div class="tagcard"><span data-t="The plot|All the pasta pesto in Amsterdam. Stolen."></span><span class="who"><b>Whose idea?</b><u class="x">Rose&rsquo;s</u><u>Yours</u><u>Namesake&rsquo;s</u></span></div></div></div>
+      <div class="fig pot" style="--x:62%; --xm:63%; --h:15vh; --hm:min(10vh, 20vw); --b:13vh; --bm:8vh"><img loading="lazy" src="/public/home-optimized/cauldron.webp" alt="An enormous pot of stolen pesto"></div>
+      <div class="fig" data-name="Wicked Witch" style="--x:max(74%, calc(62% + 16vh)); --xm:87%; --h:36vh; --hm:min(32vh, 69vw); --b:14vh; --bm:14vh; --lift:.4rem; --tx:min(-20px, calc(13vw - 84px))"><img loading="lazy" src="/test/v1/assets-v3/wicked-witch-front.webp" alt="Front-facing paper figure of the Wicked Witch in a plum dress, holding a green potion"><div class="tagwrap"><div class="tagcard"><span data-t="The baddy|The Wicked Witch. Prime suspect in pesto pinching."></span></div></div></div>
+      <div class="fig extra" data-chip="The badger" style="--x:13%; --xm:9%; --h:13vh; --hm:9.5vh; --b:11vh; --bm:1.2vh; --tx:26px"><img loading="lazy" class="happy" src="/public/home-optimized/badger-happy.webp" alt="A hopeful badger with muddy knees"><img loading="lazy" class="sad" src="/public/home-optimized/badger-sad.webp" alt=""><div class="tagwrap"><div class="tagcard"><span data-t="Not in the cast|A badger with muddy knees. Came anyway."></span></div></div></div>
+      <div class="scn birch l"><img loading="lazy" src="/test/assets-v3/birch.webp" alt=""></div><div class="scn birch r"><img loading="lazy" src="/test/assets-v3/birch.webp" alt=""></div>
     </div>
 
     <div class="magic" id="magic" aria-hidden="true"><i class="halo" id="halo"></i>
       <span class="wsp">Once upon a time&hellip;</span><span class="wsp">a stolen supper</span><span class="wsp">Rose had a plan.</span><span class="wsp">&ldquo;Not the pesto!&rdquo;</span>
       <span class="wsp">a brave-ish daddy</span><span class="wsp">one enormous spoon</span><span class="wsp">Foxy kept watch.</span><span class="wsp">The End.</span>
     </div>
-    <div class="burst" id="burst" aria-hidden="true"><img src="/test/assets-v3/star.webp" alt=""><img src="/test/assets-v3/star.webp" alt=""><img src="/test/assets-v3/star.webp" alt=""><img src="/test/assets-v3/star.webp" alt=""><img src="/test/assets-v3/star.webp" alt=""><img src="/test/assets-v3/star.webp" alt=""><img src="/test/assets-v3/star.webp" alt=""><img src="/test/assets-v3/star.webp" alt=""><img src="/test/assets-v3/star.webp" alt=""><img src="/test/assets-v3/star.webp" alt=""><img src="/test/assets-v3/star.webp" alt=""><img src="/test/assets-v3/star.webp" alt=""><img src="/test/assets-v3/star.webp" alt=""><img src="/test/assets-v3/star.webp" alt=""></div>
+    <div class="burst" id="burst" aria-hidden="true"><img loading="lazy" src="/public/home-optimized/star.webp" alt=""><img loading="lazy" src="/public/home-optimized/star.webp" alt=""><img loading="lazy" src="/public/home-optimized/star.webp" alt=""><img loading="lazy" src="/public/home-optimized/star.webp" alt=""><img loading="lazy" src="/public/home-optimized/star.webp" alt=""><img loading="lazy" src="/public/home-optimized/star.webp" alt=""><img loading="lazy" src="/public/home-optimized/star.webp" alt=""><img loading="lazy" src="/public/home-optimized/star.webp" alt=""><img loading="lazy" src="/public/home-optimized/star.webp" alt=""><img loading="lazy" src="/public/home-optimized/star.webp" alt=""><img loading="lazy" src="/public/home-optimized/star.webp" alt=""><img loading="lazy" src="/public/home-optimized/star.webp" alt=""><img loading="lazy" src="/public/home-optimized/star.webp" alt=""><img loading="lazy" src="/public/home-optimized/star.webp" alt=""></div>
     <div class="book" id="book" aria-hidden="true">
       <div class="book-in" id="bookIn">
         <div class="b-edge" aria-hidden="true"></div><div class="b-spine" aria-hidden="true"></div>
-        <div class="face front"><img class="b-mark" src="/public/namesake-wordmark.webp" alt="Namesake"><div class="plate"><i>starring</i><strong id="names"></strong></div><p class="caps b-foot">A bedtime story</p></div>
+        <div class="face front"><img loading="lazy" class="b-mark" src="/public/home-optimized/namesake-wordmark.webp" alt="Namesake"><div class="plate"><i>starring</i><strong id="names"></strong></div><p class="caps b-foot">A bedtime story</p></div>
         <div class="face back">
-          <img src="/test/v1/assets-v3/rose-stolen-supper-cut-paper-v2.webp" alt="">
+          <img loading="lazy" src="/public/home-optimized/rose-stolen-supper-cut-paper-v2.webp" alt="">
           <i class="cover-target" data-k="name" style="left:35%;top:8%"></i>
           <i class="cover-target" data-k="baddy" style="left:95%;top:49%"></i>
           <i class="cover-target" data-k="fox" style="left:32%;top:73.5%"></i>
@@ -141,7 +143,7 @@
 <dialog id="story-reader" aria-labelledby="reader-title">
   <form method="dialog"><button autofocus>Close</button></form>
   <article tabindex="0" aria-labelledby="reader-title">
-    <img class="reader-vignette" src="/test/assets-v3/pestobowl.webp" alt="">
+    <img loading="lazy" class="reader-vignette" src="/public/home-optimized/pestobowl.webp" alt="">
     <h2 id="reader-title">Rose and the Stolen Supper Spell</h2>
     <p>It was pasta pesto night in Amsterdam, and pasta pesto night was the best night of the week.</p>
     <p>Rose sat at the kitchen table with Foxy on her lap. Foxy was her cuddly fox, soft and orange, and he came everywhere.</p>
@@ -206,7 +208,7 @@
     <p>Rose and Daddy walked home as the sun went down.</p>
     <p>In every kitchen in Amsterdam, the pesto jars were full again. Daddy stirred some into the pasta, and Rose ate every last bit, with Foxy beside her bowl.</p>
     <p>And for pudding, they had strawberries. Because pesto isn't pudding. Everybody knows that.</p>
-    <img class="reader-end" src="/test/assets-v3/fox.webp" alt="">
+    <img loading="lazy" class="reader-end" src="/public/home-optimized/fox.webp" alt="">
   </article>
 </dialog>
 <dialog id="sample-editor" aria-labelledby="editor-title">
@@ -225,7 +227,7 @@
     <div class="lib-head b"><p class="caps">Lights out</p><h2>They choose tonight&rsquo;s stories. Namesake reads them aloud.</h2></div>
     <div class="cabinet" id="shelves" role="img" aria-label="A cabinet holding twelve Namesake story books">
       <div class="cabbg" aria-hidden="true"><i></i><b></b></div>
-      <div class="cgrid"><div class="bk"><img src="/test/assets-v3/shelf-ballet-slippers.webp" alt="Rose and the Magic Ballet Slippers"></div><div class="bk pick" data-n="2"><img src="/test/assets-v3/shelf-runaway-pumpkin.webp" alt="Rose and Nick and the Runaway Pumpkin"></div><div class="bk"><img src="/test/assets-v3/shelf-silent-star-sky.webp" alt="The Silent Star Sky"></div><div class="bk"><img src="/test/assets-v3/shelf-kite.webp" alt="The Kite That Would Not Come Down"></div><div class="bk pick" data-n="1"><img src="/test/v1/assets-v3/rose-stolen-supper-cut-paper-v2.webp" alt="Rose and the Stolen Supper Spell"></div><div class="bk"><img src="/test/assets-v3/shelf-torch-star.webp" alt="The Torch That Pretended to Be a Star"></div><div class="bk pick" data-n="3"><img src="/test/assets-v3/shelf-over-the-top-swing.webp" alt="Rose and the Over-the-Top Swing"></div><div class="bk"><img src="/public/home-optimized/cover-03.webp" alt="Rose and the Unicorn Mystery"></div><div class="bk"><img src="/test/assets-v3/shelf-brick-by-brick.webp" alt="Brick by Brick, the Golden Hunt"></div><div class="bk pick" data-n="4"><img src="/test/assets-v3/shelf-toy-grabber.webp" alt="Rose and the Toy Grabber"></div><div class="bk"><img src="/public/home-optimized/cover-20.webp" alt="The Sandcastle Picnic Fort"></div><div class="bk"><img src="/test/assets-v3/shelf-sparkle-shed.webp" alt="The Sparkle Behind the Shed"></div></div>
+      <div class="cgrid"><div class="bk"><img loading="lazy" src="/public/home-optimized/shelf-ballet-slippers.webp" alt="Rose and the Magic Ballet Slippers"></div><div class="bk pick" data-n="2"><img loading="lazy" src="/public/home-optimized/shelf-runaway-pumpkin.webp" alt="Rose and Nick and the Runaway Pumpkin"></div><div class="bk"><img loading="lazy" src="/public/home-optimized/shelf-silent-star-sky.webp" alt="The Silent Star Sky"></div><div class="bk"><img loading="lazy" src="/public/home-optimized/shelf-kite.webp" alt="The Kite That Would Not Come Down"></div><div class="bk pick" data-n="1"><img loading="lazy" src="/public/home-optimized/rose-stolen-supper-cut-paper-v2.webp" alt="Rose and the Stolen Supper Spell"></div><div class="bk"><img loading="lazy" src="/public/home-optimized/shelf-torch-star.webp" alt="The Torch That Pretended to Be a Star"></div><div class="bk pick" data-n="3"><img loading="lazy" src="/public/home-optimized/shelf-over-the-top-swing.webp" alt="Rose and the Over-the-Top Swing"></div><div class="bk"><img loading="lazy" src="/public/home-optimized/cover-03.webp" alt="Rose and the Unicorn Mystery"></div><div class="bk"><img loading="lazy" src="/public/home-optimized/shelf-brick-by-brick.webp" alt="Brick by Brick, the Golden Hunt"></div><div class="bk pick" data-n="4"><img loading="lazy" src="/public/home-optimized/shelf-toy-grabber.webp" alt="Rose and the Toy Grabber"></div><div class="bk"><img loading="lazy" src="/public/home-optimized/cover-20.webp" alt="The Sandcastle Picnic Fort"></div><div class="bk"><img loading="lazy" src="/public/home-optimized/shelf-sparkle-shed.webp" alt="The Sparkle Behind the Shed"></div></div>
     </div>
     <div class="night" id="night"></div>
     <div class="bedtime" id="bedtime">
@@ -233,7 +235,7 @@
         <defs>
           <!-- Only the fur below the haunch is visible; the tail root sits behind it. -->
           <clipPath id="belowHaunch"><path d="M620 481 Q680 523 746 524 Q824 548 893 541 L921 536 L921 554 Q938 539 946 517 L1022 500 V969 H620Z"/></clipPath>
-          <image id="bedtime-scene-art" href="/test/assets-v3/bedasleep.webp" width="1022" height="969"/>
+          <image id="bedtime-scene-art" href="/public/home-optimized/bedasleep.webp" width="1022" height="969"/>
           <!-- Sample the flank at its original scale; mirror the second half at the seam. -->
           <svg id="cat-felt" width="96" height="59" viewBox="813 424 96 59">
             <use href="#bedtime-scene-art"/>
@@ -254,14 +256,14 @@
       </svg>
     </div>
     <div class="devs" id="spk">
-      <div class="dev"><b></b><b></b><b></b><img src="/test/assets-v3/dev-player.webp" alt=""><span>Yoto</span></div>
-      <div class="dev"><b></b><b></b><b></b><img src="/test/assets-v3/dev-speaker.webp" alt=""><span>Alexa</span></div>
-      <div class="dev"><b></b><b></b><b></b><img src="/test/assets-v3/dev-nest.webp" alt=""><span>Google Nest</span></div>
-      <div class="dev ph"><b></b><b></b><b></b><img src="/test/assets-v3/dev-phone-off.webp" alt=""><span>Phone, screen off</span></div>
+      <div class="dev"><b></b><b></b><b></b><img loading="lazy" src="/public/home-optimized/dev-player.webp" alt=""><span>Yoto</span></div>
+      <div class="dev"><b></b><b></b><b></b><img loading="lazy" src="/public/home-optimized/dev-speaker.webp" alt=""><span>Alexa</span></div>
+      <div class="dev"><b></b><b></b><b></b><img loading="lazy" src="/public/home-optimized/dev-nest.webp" alt=""><span>Google Nest</span></div>
+      <div class="dev ph"><b></b><b></b><b></b><img loading="lazy" src="/public/home-optimized/dev-phone-off.webp" alt=""><span>Phone, screen off</span></div>
     </div>
     <button class="now" id="now" type="button" aria-label="Tonight's queue: four stories, about fifteen minutes. Play or pause the first story, Rose and the Stolen Supper Spell">
       <span class="caps">Tonight&rsquo;s queue &middot; 4 stories &middot; about 15 minutes</span>
-      <span class="q"><img src="/test/v1/assets-v3/rose-stolen-supper-cut-paper-v2.webp" alt=""><img src="/test/assets-v3/shelf-runaway-pumpkin.webp" alt=""><img src="/test/assets-v3/shelf-over-the-top-swing.webp" alt=""><img src="/test/assets-v3/shelf-toy-grabber.webp" alt=""><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></span>
+      <span class="q"><img loading="lazy" src="/public/home-optimized/rose-stolen-supper-cut-paper-v2.webp" alt=""><img loading="lazy" src="/public/home-optimized/shelf-runaway-pumpkin.webp" alt=""><img loading="lazy" src="/public/home-optimized/shelf-over-the-top-swing.webp" alt=""><img loading="lazy" src="/public/home-optimized/shelf-toy-grabber.webp" alt=""><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></span>
       <strong>1. Rose and the Stolen Supper Spell</strong><small id="nowHint">Tap to hear it</small>
     </button>
     <div class="drape l" aria-hidden="true"></div><div class="drape r" aria-hidden="true"></div>
@@ -282,17 +284,17 @@
     <ol class="phone-steps">
       <li class="phone-step">
         <h3>Pick who&rsquo;s in it</h3>
-        <div class="iphone-crop"><img src="/test/v1/assets-product/screen-cast.webp?v=1d" width="1170" height="1372" alt="Rose, Daddy and Foxy are selected, with the Sock Monster chosen as the villain." loading="lazy"></div>
+        <div class="iphone-crop"><img src="/public/home-optimized/screen-cast.webp?v=1d" width="1170" height="1372" alt="Rose, Daddy and Foxy are selected, with the Sock Monster chosen as the villain." loading="lazy"></div>
         <p class="phone-caption">Rose stars, with Daddy and Foxy beside her. The Sock Monster is up to no good.</p>
       </li>
       <li class="phone-step">
         <h3>Give it a mood and an idea</h3>
-        <div class="iphone-crop"><img src="/test/v1/assets-product/screen-idea.webp" width="1170" height="1372" alt="Magical is selected. The idea field describes Rose entering a unicorn in a pony show." loading="lazy"></div>
+        <div class="iphone-crop"><img src="/public/home-optimized/screen-idea.webp" width="1170" height="1372" alt="Magical is selected. The idea field describes Rose entering a unicorn in a pony show." loading="lazy"></div>
         <p class="phone-caption">Tap &ldquo;Magical&rdquo;, then type or get your child to say the idea. Stuck? Tap Inspire me.</p>
       </li>
       <li class="phone-step">
         <h3>Read it, then say yes</h3>
-        <div class="iphone-crop"><img src="/test/v1/assets-product/screen-review.webp" width="1170" height="1372" alt="The illustrated cover of A Sock for the Unicorn Show above the button to approve Rose’s story." loading="lazy"></div>
+        <div class="iphone-crop"><img src="/public/home-optimized/screen-review.webp" width="1170" height="1372" alt="The illustrated cover of A Sock for the Unicorn Show above the button to approve Rose’s story." loading="lazy"></div>
         <p class="phone-caption">You see the cover and the whole story first. Nothing plays until you approve it.</p>
       </li>
     </ol>
@@ -304,9 +306,9 @@
   <h2>Hear more stories</h2>
   <p class="lede">Choose a book to hear a story made with Namesake.</p>
   <div class="tracks" id="tracks">
-    <button class="track" type="button" data-id="santosh-3-racing-tiger" data-src="/public/stories/santosh-3-racing-tiger.mp3"><span class="bko"><img src="/public/stories/santosh-3-racing-tiger.webp" alt="" loading="lazy"><i class="pg" aria-hidden="true"></i></span><strong>The Tiger in the Racing Seat</strong><small>For Santosh &middot; Female voice, American</small><span class="play"><span class="pi" aria-hidden="true"></span><span class="pt"><b>Play</b><small>4:52</small></span></span></button>
-    <button class="track" type="button" data-id="rose-stolen-supper-spell" data-src="/test/v1/assets-product/rose-and-the-stolen-supper-spell-sulafat-cackly-witch.mp3?v=repaired-v4"><span class="bko"><img src="/test/v1/assets-v3/rose-stolen-supper-cut-paper-v2.webp" alt="" loading="lazy"><i class="pg" aria-hidden="true"></i></span><strong>Rose and the Stolen Supper Spell</strong><small>For Rose &middot; Female voice, British</small><span class="play"><span class="pi" aria-hidden="true"></span><span class="pt"><b>Play</b><small>7:30</small></span></span></button>
-    <button class="track" type="button" data-id="martin-sofia-very-bad-hiders" data-src="/test/v1/assets-product/martin-sofia-and-the-very-bad-hiders-puck.mp3"><span class="bko"><img src="/test/v1/assets-product/martin-sofia-very-bad-hiders.webp" alt="" loading="lazy"><i class="pg" aria-hidden="true"></i></span><strong>Martin, Sofia and the Very Bad Hiders</strong><small>For Martin and Sofia &middot; Male voice, British</small><span class="play"><span class="pi" aria-hidden="true"></span><span class="pt"><b>Play</b><small>5:52</small></span></span></button>
+    <button class="track" type="button" data-id="santosh-3-racing-tiger" data-src="/public/stories/santosh-3-racing-tiger.mp3"><span class="bko"><img src="/public/home-optimized/santosh-3-racing-tiger.webp" alt="" loading="lazy"><i class="pg" aria-hidden="true"></i></span><strong>The Tiger in the Racing Seat</strong><small>For Santosh &middot; Female voice, American</small><span class="play"><span class="pi" aria-hidden="true"></span><span class="pt"><b>Play</b><small>4:52</small></span></span></button>
+    <button class="track" type="button" data-id="rose-stolen-supper-spell" data-src="/test/v1/assets-product/rose-and-the-stolen-supper-spell-sulafat-cackly-witch.mp3?v=repaired-v4"><span class="bko"><img src="/public/home-optimized/rose-stolen-supper-cut-paper-v2.webp" alt="" loading="lazy"><i class="pg" aria-hidden="true"></i></span><strong>Rose and the Stolen Supper Spell</strong><small>For Rose &middot; Female voice, British</small><span class="play"><span class="pi" aria-hidden="true"></span><span class="pt"><b>Play</b><small>7:30</small></span></span></button>
+    <button class="track" type="button" data-id="martin-sofia-very-bad-hiders" data-src="/test/v1/assets-product/martin-sofia-and-the-very-bad-hiders-puck.mp3"><span class="bko"><img src="/public/home-optimized/martin-sofia-very-bad-hiders.webp" alt="" loading="lazy"><i class="pg" aria-hidden="true"></i></span><strong>Martin, Sofia and the Very Bad Hiders</strong><small>For Martin and Sofia &middot; Male voice, British</small><span class="play"><span class="pi" aria-hidden="true"></span><span class="pt"><b>Play</b><small>5:52</small></span></span></button>
   </div>
   <div class="readalong" id="readalong" hidden>
     <p class="caps"><span id="raTitle"></span> &middot; read along</p>
@@ -320,12 +322,12 @@
   <h2>Plays wherever bedtime happens.</h2>
   <p class="lede">Choose tonight&rsquo;s stories on your phone, then put it down. Namesake plays through the speaker they already have, at home or on the way there.</p>
   <ul class="devgrid">
-    <li><img src="/test/assets-v3/dev-phone-off.webp" alt="" loading="lazy"><h3>Your phone, screen off</h3><p>Lock it and turn it face down. The queue keeps playing, then stops.</p></li>
-    <li><img src="/test/assets-v3/dev-player.webp" alt="" loading="lazy"><h3>Yoto</h3><p>Their stories on the player they already love.</p></li>
-    <li><img src="/test/assets-v3/dev-speaker.webp" alt="" loading="lazy"><h3>Alexa</h3><p>Ask Alexa for tonight&rsquo;s story.</p></li>
-    <li><img src="/test/assets-v3/dev-nest.webp" alt="" loading="lazy"><h3>Google Cast</h3><p>Send it to a Nest or any Cast speaker.</p></li>
-    <li><img src="/test/assets-v3/dev-box.webp" alt="" loading="lazy"><h3>Tonies <em>Coming soon</em></h3><p>Their stories on a Creative Tonie.</p></li>
-    <li><img class="wide" src="/test/assets-v3/dev-car.webp" alt="" loading="lazy"><h3>In the car</h3><p>Android Auto and Apple CarPlay. An alternative to a screen in the headrest, or the same album for the fortieth time.</p></li>
+    <li><img src="/public/home-optimized/dev-phone-off.webp" alt="" loading="lazy"><h3>Your phone, screen off</h3><p>Lock it and turn it face down. The queue keeps playing, then stops.</p></li>
+    <li><img src="/public/home-optimized/dev-player.webp" alt="" loading="lazy"><h3>Yoto</h3><p>Their stories on the player they already love.</p></li>
+    <li><img src="/public/home-optimized/dev-speaker.webp" alt="" loading="lazy"><h3>Alexa</h3><p>Ask Alexa for tonight&rsquo;s story.</p></li>
+    <li><img src="/public/home-optimized/dev-nest.webp" alt="" loading="lazy"><h3>Google Cast</h3><p>Send it to a Nest or any Cast speaker.</p></li>
+    <li><img src="/public/home-optimized/dev-box.webp" alt="" loading="lazy"><h3>Tonies <em>Coming soon</em></h3><p>Their stories on a Creative Tonie.</p></li>
+    <li><img class="wide" src="/public/home-optimized/dev-car.webp" alt="" loading="lazy"><h3>In the car</h3><p>Android Auto and Apple CarPlay. An alternative to a screen in the headrest, or the same album for the fortieth time.</p></li>
   </ul>
 </div></section>
 
@@ -333,12 +335,12 @@
   <p class="caps">In six languages</p>
   <h2>Their adventure, in the language they know best.</h2>
   <ul class="language-gallery" role="list">
-    <li><figure lang="en"><img src="/public/covers/cover-en-moonlit-map.webp" width="832" height="1248" alt="Rose and the Moonlit Map" loading="lazy"><figcaption>English</figcaption></figure></li>
-    <li><figure lang="fr"><img src="/public/covers/cover-fr-lanterne.webp" width="832" height="1248" alt="Rose et la Lanterne Perdue" loading="lazy"><figcaption>Français</figcaption></figure></li>
-    <li><figure lang="de"><img src="/public/covers/cover-de-sternenbruecke.webp" width="832" height="1248" alt="Rose und die Sternenbrücke" loading="lazy"><figcaption>Deutsch</figcaption></figure></li>
-    <li><figure lang="es"><img src="/public/covers/cover-es-luciernagas.webp" width="832" height="1248" alt="Rose y el Jardín de las Luciérnagas" loading="lazy"><figcaption>Español</figcaption></figure></li>
-    <li><figure lang="it"><img src="/public/covers/cover-it-nuvole.webp" width="832" height="1248" alt="Rose e la Chiave delle Nuvole" loading="lazy"><figcaption>Italiano</figcaption></figure></li>
-    <li><figure lang="nl"><img src="/public/covers/cover-nl-fluisterbos.webp" width="832" height="1248" alt="Rose en het Fluisterbos" loading="lazy"><figcaption>Nederlands</figcaption></figure></li>
+    <li><figure lang="en"><img src="/public/home-optimized/cover-en-moonlit-map.webp" width="832" height="1248" alt="Rose and the Moonlit Map" loading="lazy"><figcaption>English</figcaption></figure></li>
+    <li><figure lang="fr"><img src="/public/home-optimized/cover-fr-lanterne.webp" width="832" height="1248" alt="Rose et la Lanterne Perdue" loading="lazy"><figcaption>Français</figcaption></figure></li>
+    <li><figure lang="de"><img src="/public/home-optimized/cover-de-sternenbruecke.webp" width="832" height="1248" alt="Rose und die Sternenbrücke" loading="lazy"><figcaption>Deutsch</figcaption></figure></li>
+    <li><figure lang="es"><img src="/public/home-optimized/cover-es-luciernagas.webp" width="832" height="1248" alt="Rose y el Jardín de las Luciérnagas" loading="lazy"><figcaption>Español</figcaption></figure></li>
+    <li><figure lang="it"><img src="/public/home-optimized/cover-it-nuvole.webp" width="832" height="1248" alt="Rose e la Chiave delle Nuvole" loading="lazy"><figcaption>Italiano</figcaption></figure></li>
+    <li><figure lang="nl"><img src="/public/home-optimized/cover-nl-fluisterbos.webp" width="832" height="1248" alt="Rose en het Fluisterbos" loading="lazy"><figcaption>Nederlands</figcaption></figure></li>
   </ul>
   <p class="lede">Read aloud by a narrator who sounds at home in every language. Warm, unhurried, never robotic.</p>
 </div></section>
