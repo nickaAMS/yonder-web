@@ -23,17 +23,12 @@
   <meta name="twitter:image" content="https://trynamesake.com/public/illustrations/family-bedtime.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/public/site-chrome.css">
   <style>
     :root{--ink:oklch(16% .035 275);--night:oklch(21% .045 275);--paper:oklch(95% .025 77);--cream:oklch(88% .04 72);--honey:oklch(76% .13 72);--rose:oklch(59% .09 25);--mist:oklch(82% .018 72);--line:oklch(90% .03 75/.18);--serif:"Cormorant Garamond",Georgia,serif;--sans:"Plus Jakarta Sans",Arial,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:16px;line-height:1.6}a{color:inherit}button,a{font:inherit}
     .skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;z-index:9;background:var(--paper);color:var(--ink);padding:.7rem 1rem;border-radius:.5rem}
-    .nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.25rem clamp(1.25rem,4vw,4rem);border-bottom:1px solid var(--line)}
-    .wordmark{font:600 2rem/1 var(--serif);text-decoration:none;letter-spacing:-.04em;color:var(--paper)}
-    .nav-links{display:flex;align-items:center;gap:1.25rem}
-    .nav-link{color:var(--mist);text-decoration:none;font-weight:600;font-size:.85rem}
-    .nav-link:hover,.nav-link.is-active{color:var(--paper);text-decoration:underline}
-    .button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--honey);border-radius:999px;padding:.65rem 1.1rem;text-decoration:none;font-weight:700;font-size:.82rem;color:var(--honey);background:transparent;transition:transform .2s var(--ease),background .2s,box-shadow .2s}
-    .button:hover{transform:translateY(-2px);background:var(--paper);color:var(--ink);box-shadow:0 12px 26px oklch(10% .02 275/.22)}
     .eyebrow{color:var(--honey);font-weight:700;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;margin:0 0 1.25rem}
     article{max-width:40rem;margin:0 auto;padding:clamp(3rem,8vw,5rem) clamp(1.25rem,6vw,2rem) clamp(4rem,9vw,6rem)}
     .post-date{display:block;color:var(--honey);font-weight:700;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:1.25rem}
@@ -43,21 +38,14 @@
     article p:first-of-type{font-size:1.18rem;color:var(--mist)}
     .back-link{display:inline-block;margin-top:1rem;color:var(--honey);font-weight:700;font-size:.85rem;text-decoration:none}
     .back-link:hover{text-decoration:underline}
-    .footer{padding:1.5rem clamp(1.25rem,4vw,4rem);display:flex;justify-content:space-between;gap:1rem;color:var(--mist);font-size:.72rem;background:var(--night)}
-    .footer a{text-decoration:none;color:inherit}
-    .footer a:hover{text-decoration:underline}
-    @media(max-width:600px){.nav{flex-wrap:wrap}.footer{flex-direction:column;gap:.4rem}}
   </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <nav class="nav" aria-label="Main navigation">
-    <a class="wordmark" href="../index.html"><img src="../public/namesake-wordmark.webp" alt="Namesake" width="1004" height="324" style="height:2.6rem;width:auto;display:block"></a>
-    <div class="nav-links">
-      <a class="nav-link is-active" href="../blog.html">Blog</a>
-      <a class="nav-link" href="../faq.html">FAQ</a>
-      <a class="button" href="/download">Get the app</a>
-    </div>
+  <nav class="site-top" aria-label="Main navigation">
+    <a class="site-logo" href="/"><img src="/public/home-optimized/namesake-wordmark.webp" alt="Namesake home" width="1004" height="324"></a>
+    <div class="site-links"><a href="/blog.html">Blog</a><a href="/faq.html">FAQ</a></div>
+    <div class="site-get"><a href="/download">Get the app</a></div>
   </nav>
   <main id="main">
     <article>
@@ -147,6 +135,9 @@
       <a class="back-link" href="../blog.html">← Back to the blog</a>
     </article>
   </main>
-  <footer class="footer"><span>© 2026 Namesake · Amsterdam</span><span><a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></span></footer>
+  <footer class="site-foot">
+    <nav aria-label="Footer navigation"><a href="/test/v1/how-it-works.html">How we shape their stories</a><a href="/team/">The Team</a><a href="/blog.html">Blog</a><a href="/faq.html">FAQ</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/delete-account.html">Delete account</a></nav>
+    <p>&copy; 2026 Namesake &middot; Amsterdam</p>
+  </footer>
 </body>
 </html>

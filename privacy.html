@@ -10,6 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/public/site-chrome.css">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
@@ -26,21 +28,11 @@
       font-weight: 300;
       -webkit-font-smoothing: antialiased;
       line-height: 1.7;
-      padding: 0 1.5rem;
     }
     .container {
-      max-width: 720px;
+      width: min(720px, 100% - 3rem);
       margin: 0 auto;
       padding: 4rem 0 6rem;
-    }
-    .brand {
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
-      font-size: 1.1rem;
-      color: var(--accent);
-      margin-bottom: 2.5rem;
-      display: block;
-      text-decoration: none;
     }
     h1 {
       font-family: 'Cormorant Garamond', serif;
@@ -79,8 +71,12 @@
   </style>
 </head>
 <body>
+  <nav class="site-top" aria-label="Main navigation">
+    <a class="site-logo" href="/"><img src="/public/home-optimized/namesake-wordmark.webp" alt="Namesake home" width="1004" height="324"></a>
+    <div class="site-links"><a href="/blog.html">Blog</a><a href="/faq.html">FAQ</a></div>
+    <div class="site-get"><a href="/download">Get the app</a></div>
+  </nav>
   <div class="container">
-    <a class="brand" href="/">Namesake Stories</a>
     <h1>Privacy Policy</h1>
     <p class="updated">Last updated: 3 December 2026</p>
 
@@ -141,8 +137,10 @@
     <h2>8. Contact</h2>
     <p>If you have questions about this policy, please email us at <a href="mailto:hello@trynamesake.com">hello@trynamesake.com</a>.</p>
 
-    <hr />
-    <p style="font-size:0.8rem; color: var(--text-2);">© 2026 Namesake Stories. All rights reserved.</p>
   </div>
+  <footer class="site-foot">
+    <nav aria-label="Footer navigation"><a href="/test/v1/how-it-works.html">How we shape their stories</a><a href="/team/">The Team</a><a href="/blog.html">Blog</a><a href="/faq.html">FAQ</a><a href="/privacy.html" aria-current="page">Privacy</a><a href="/terms.html">Terms</a><a href="/delete-account.html">Delete account</a></nav>
+    <p>&copy; 2026 Namesake &middot; Amsterdam</p>
+  </footer>
 </body>
 </html>

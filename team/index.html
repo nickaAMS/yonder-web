@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/public/site-chrome.css">
   <style>
     :root {
       --ink:#232842; --navy:#1f2a55; --paper:#f6eddb; --line:#b7aa91;
@@ -23,11 +24,7 @@
     h1,h2,h3,p,figure { margin:0; }
     h1,h2,h3 { font-family:var(--display); font-weight:600; text-wrap:balance; }
     .skip { position:absolute; inset:.5rem auto auto .5rem; transform:translateY(-150%); }
-    .skip:focus { transform:none; padding:.5rem 1rem; background:var(--paper); z-index:1; }
-    .masthead { background:var(--navy); color:var(--paper); }
-    .nav { display:flex; justify-content:space-between; align-items:center; gap:1rem; max-width:76rem; margin:auto; padding:.8rem var(--gutter); }
-    .wordmark img { display:block; width:clamp(6.5rem,15vw,9rem); height:auto; }
-    .nav > a:last-child { padding:.5rem 0; font-weight:500; font-size:.94rem; }
+    .skip:focus { transform:none; padding:.5rem 1rem; background:var(--paper); z-index:9; }
     main { max-width:72rem; margin:auto; padding:clamp(2.6rem,6vw,5rem) var(--gutter); }
     .intro { padding-bottom:clamp(1.3rem,3vw,2.1rem); border-bottom:1px solid var(--line); }
     h1 { font-size:clamp(3.4rem,8vw,6rem); line-height:.94; letter-spacing:-.03em; }
@@ -41,9 +38,6 @@
     .bio h3 { margin:1.55rem 0 .45rem; font-size:1.65rem; line-height:1.1; }
     .bio nav { display:flex; flex-wrap:wrap; gap:.3rem 1.3rem; margin-top:1.3rem; font-size:.95rem; font-weight:600; }
     .bio nav a { display:inline-flex; align-items:center; min-height:44px; }
-    footer { border-top:1px solid var(--line); padding:1.25rem var(--gutter); text-align:center; font-size:.9rem; }
-    footer nav { display:flex; justify-content:center; flex-wrap:wrap; gap:.45rem 1.35rem; }
-    footer p { margin-top:.6rem; }
     @media (max-width:680px) {
       .profile { grid-template-columns:1fr; }
       .portrait { max-width:26rem; }
@@ -52,12 +46,11 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead">
-    <nav class="nav" aria-label="Main navigation">
-      <a class="wordmark" href="/"><img src="/public/home-optimized/namesake-wordmark.webp" width="1004" height="324" alt="Namesake home"></a>
-      <a href="/download">Get the app</a>
-    </nav>
-  </header>
+  <nav class="site-top" aria-label="Main navigation">
+    <a class="site-logo" href="/"><img src="/public/home-optimized/namesake-wordmark.webp" alt="Namesake home" width="1004" height="324"></a>
+    <div class="site-links"><a href="/blog.html">Blog</a><a href="/faq.html">FAQ</a></div>
+    <div class="site-get"><a href="/download">Get the app</a></div>
+  </nav>
   <main id="main">
     <header class="intro">
       <h1>The Team</h1>
@@ -84,16 +77,9 @@
       </div>
     </article>
   </main>
-  <footer>
-    <nav aria-label="Footer navigation">
-      <a href="/">Home</a>
-      <a href="/team/" aria-current="page">The Team</a>
-      <a href="/blog.html">Blog</a>
-      <a href="/faq.html">FAQ</a>
-      <a href="/privacy.html">Privacy</a>
-      <a href="/terms.html">Terms</a>
-    </nav>
-    <p>© 2026 Namesake · Amsterdam</p>
+  <footer class="site-foot">
+    <nav aria-label="Footer navigation"><a href="/test/v1/how-it-works.html">How we shape their stories</a><a href="/team/" aria-current="page">The Team</a><a href="/blog.html">Blog</a><a href="/faq.html">FAQ</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/delete-account.html">Delete account</a></nav>
+    <p>&copy; 2026 Namesake &middot; Amsterdam</p>
   </footer>
 </body>
 </html>

@@ -1,0 +1,38 @@
+/* The homepage's header and footer, for every other page. Keep in step with .top and .foot in /test/v1/site.css. */
+.site-top { position:sticky; z-index:8; top:0; height:56px; }
+.site-top::before {
+  content:""; position:absolute; inset:0;
+  background:
+    repeating-linear-gradient(0deg, #fae6bc11 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, #161d2b14 0 1px, transparent 1px 4px),
+    #213957;
+  mask:
+    radial-gradient(ellipse 50% 100% at 50% 0%, #171014 96%, transparent) center bottom / clamp(44px,5vw,76px) 8px repeat-x,
+    linear-gradient(#171014, #171014) center top / 100% calc(100% - 7px) no-repeat;
+}
+.site-top a { font-family:Jost,system-ui,sans-serif; line-height:1; text-transform:uppercase; text-decoration:none; }
+.site-logo { position:absolute; top:6px; left:50%; transform:translateX(-50%); }
+.site-logo img { display:block; width:auto; max-width:none; height:36px; }
+.site-links, .site-get { position:absolute; top:0; height:48px; display:flex; align-items:center; gap:1.5rem; }
+.site-links { left:clamp(.9rem,3vw,2.2rem); }
+.site-get { right:clamp(.9rem,3vw,2.2rem); }
+.site-links a, .site-get a { display:flex; align-items:center; min-height:32px; }
+.site-links a { padding:.7rem 0; color:#efe4cf; font-size:.76rem; font-weight:500; letter-spacing:.2em; }
+.site-links a:hover, .site-links a[aria-current] { color:#efe4cf; text-decoration:underline; text-underline-offset:.35em; }
+.site-get a { padding:.68rem .95rem; border-radius:2px; background:#efe4cf; color:#1f2a55; font-size:.72rem; font-weight:600; letter-spacing:.16em; }
+.site-get a:hover { color:#1f2a55; text-decoration:none; }
+.site-top a:focus-visible { outline:2px solid #f2c14e; outline-offset:3px; }
+/* On short pages the footer sits at the bottom of the screen. */
+body { min-height:100vh; }
+.site-foot { position:sticky; top:100vh; padding:1.8rem clamp(1.2rem,5vw,4rem) 2.4rem; background:#efe3c8 url(/test/assets-v3/wall.webp) center/cover; color:#232842; text-align:center; font:400 .86rem/1.4 Jost,system-ui,sans-serif; }
+.site-foot nav { display:flex; flex-wrap:wrap; justify-content:center; gap:.5rem 1.6rem; }
+.site-foot a { color:#232842; text-decoration:none; }
+.site-foot a:hover, .site-foot a[aria-current] { color:#232842; text-decoration:underline; text-underline-offset:.2em; }
+.site-foot a:focus-visible { outline:2px solid #c8452c; outline-offset:3px; }
+.site-foot p { margin:.5rem 0 0; color:inherit; font:inherit; }
+@media (max-width:760px) {
+  .site-links { left:.7rem; gap:.85rem; }
+  .site-links a { font-size:.62rem; letter-spacing:.12em; }
+  .site-get { right:.6rem; }
+  .site-get a { padding:.55rem; font-size:.58rem; letter-spacing:.08em; }
+}

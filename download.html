@@ -12,6 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&amp;family=Jost:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/public/site-chrome.css">
   <style>
     :root { --navy:#1f2a55; --cream:#efe4cf; --tomato:#a5322a; --ink:#232842;
             --display:"Cormorant Garamond",Georgia,serif; --text:"Jost",system-ui,sans-serif;
@@ -25,26 +26,6 @@
     }
     a { color:inherit; } h1,h2,h3,p { margin-top:0; }
     .skip-link { position:absolute; left:-9999px; } .skip-link:focus { left:1rem; top:1rem; z-index:60; padding:.7rem 1rem; background:var(--cream); color:var(--navy); }
-    /* Match the blue canvas and shallow scallops on /test/v1. */
-    .top { position:fixed; z-index:40; top:0; left:0; right:0; }
-    .topwrap { filter:drop-shadow(0 2px 2px #16284956); }
-    .valance {
-      --scallop-width:clamp(44px,5vw,76px);
-      --scallop-depth:8px;
-      height:56px;
-      background:
-        repeating-linear-gradient(0deg, #fae6bc11 0 1px, transparent 1px 3px),
-        repeating-linear-gradient(90deg, #161d2b14 0 1px, transparent 1px 4px),
-        #213957;
-      mask:
-        radial-gradient(ellipse 50% 100% at 50% 0%,#171014 96%,transparent)
-          center bottom / var(--scallop-width) var(--scallop-depth) repeat-x,
-        linear-gradient(#171014,#171014) center top / 100% calc(100% - var(--scallop-depth) + 1px) no-repeat;
-    }
-    .wordmark { position:absolute; top:6px; left:50%; transform:translateX(-50%); }
-    .wordmark img { height:36px; width:auto; display:block; }
-    .top { position:relative }
-    .back { position:absolute; top:12px; left:5%; text-decoration:none; color:var(--cream) }
     main { max-width:940px; margin:clamp(36px,8vh,100px) auto 48px; padding:0 24px; display:grid;
       grid-template-columns: 1fr 1.15fr; gap:0 7%; align-items:start }
     header { text-align:center }
@@ -84,7 +65,6 @@
     .guide[open] summary::after { content:"Hide walkthrough" }
     .guide img { display:block; width:100%; height:auto; border-radius:6px; margin:4px auto 16px }
     .guide + .step { margin-top:5px }
-    footer { display:flex; justify-content:center; gap:24px; font-size:14px; padding-bottom:28px }
     [hidden] { display:none }
     @media(max-width:760px) {
       main { display:block; max-width:490px; padding:0 14px; margin:20px auto 26px }
@@ -103,10 +83,9 @@
   </style>
 </head>
 <body>
-  <nav class="top">
-    <div class="topwrap"><div class="valance"></div></div>
-    <a class="back" href="https://trynamesake.com/">← Home</a>
-    <a class="wordmark" href="https://trynamesake.com/"><img src="/public/namesake-wordmark.webp" alt="Namesake"></a>
+  <nav class="site-top" aria-label="Main navigation">
+    <a class="site-logo" href="/"><img src="/public/home-optimized/namesake-wordmark.webp" alt="Namesake home" width="1004" height="324"></a>
+    <div class="site-links"><a href="/blog.html">Blog</a><a href="/faq.html">FAQ</a></div>
   </nav>
   <main>
     <header>
@@ -160,10 +139,9 @@
       </section>
     </article>
   </main>
-  <footer>
-    <a href="/faq.html">FAQ</a>
-    <a href="/privacy.html">Privacy</a>
-    <a href="/terms.html">Terms</a>
+  <footer class="site-foot">
+    <nav aria-label="Footer navigation"><a href="/test/v1/how-it-works.html">How we shape their stories</a><a href="/team/">The Team</a><a href="/blog.html">Blog</a><a href="/faq.html">FAQ</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/delete-account.html">Delete account</a></nav>
+    <p>&copy; 2026 Namesake &middot; Amsterdam</p>
   </footer>
   <script>
     const buttons = document.querySelectorAll('.switch button');
