@@ -6,6 +6,9 @@
     repeating-linear-gradient(0deg, #fae6bc11 0 1px, transparent 1px 3px),
     repeating-linear-gradient(90deg, #161d2b14 0 1px, transparent 1px 4px),
     #213957;
+  -webkit-mask:
+    radial-gradient(ellipse 50% 100% at 50% 0%, #171014 96%, transparent) center bottom / clamp(44px,5vw,76px) 8px repeat-x,
+    linear-gradient(#171014, #171014) center top / 100% calc(100% - 7px) no-repeat;
   mask:
     radial-gradient(ellipse 50% 100% at 50% 0%, #171014 96%, transparent) center bottom / clamp(44px,5vw,76px) 8px repeat-x,
     linear-gradient(#171014, #171014) center top / 100% calc(100% - 7px) no-repeat;
@@ -23,8 +26,8 @@
 .site-get a:hover { color:#1f2a55; text-decoration:none; }
 .site-top a:focus-visible { outline:2px solid #f2c14e; outline-offset:3px; }
 /* On short pages the footer sits at the bottom of the screen. */
-body { min-height:100vh; }
-.site-foot { position:sticky; top:100vh; padding:1.8rem clamp(1.2rem,5vw,4rem) 2.4rem; background:#efe3c8 url(/test/assets-v3/wall.webp) center/cover; color:#232842; text-align:center; font:400 .86rem/1.4 Jost,system-ui,sans-serif; }
+body { min-height:100vh; min-height:100svh; }
+.site-foot { position:sticky; top:100vh; top:100svh; border-top:1px solid #b7aa91; padding:1.8rem clamp(1.2rem,5vw,4rem) 2.4rem; background:#efe3c8 url(/test/assets-v3/wall.webp) center/cover; color:#232842; text-align:center; font:400 .86rem/1.4 Jost,system-ui,sans-serif; }
 .site-foot nav { display:flex; flex-wrap:wrap; justify-content:center; gap:.5rem 1.6rem; }
 .site-foot a { color:#232842; text-decoration:none; }
 .site-foot a:hover, .site-foot a[aria-current] { color:#232842; text-decoration:underline; text-underline-offset:.2em; }
